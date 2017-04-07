@@ -1,4 +1,5 @@
 MACRO API:
+
 LOCAL_HOOK(src_function_name, dest_function_name) : use it out of function
 LOCAL_HOOK_CPP(src_function_name, dest_function_name) : use it out of function
 LOCAL_HOOK_INIT(src_function_name) : use it out of function
